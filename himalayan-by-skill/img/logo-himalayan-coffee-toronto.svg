@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 170"><g transform="translate(0 10)">
+      <g stroke="#6b5040" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="30" cy="32" r="11" fill="#f5dca0"/><circle cx="90" cy="32" r="11" fill="#f5dca0"/>
+        <path d="M60 22 C94 22 108 44 106 72 C104 96 116 120 112 140 C108 156 88 158 60 158 C32 158 12 156 8 140 C4 120 16 96 14 72 C12 44 26 22 60 22Z" fill="#f5dca0"/>
+      </g>
+      <circle cx="30" cy="33" r="5" fill="#ecc887"/><circle cx="90" cy="33" r="5" fill="#ecc887"/>
+      <ellipse cx="60" cy="124" rx="31" ry="27" fill="#fbecc6"/>
+      <g stroke="#6b5040" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="40" cy="153" rx="12" ry="7" fill="#f5dca0"/><ellipse cx="80" cy="153" rx="12" ry="7" fill="#f5dca0"/>
+        <circle cx="60" cy="74" r="9" fill="none" stroke-width="2"/>
+        <path d="M60 72 v4 M55.5 77 q4.5 3.5 9 0" fill="none" stroke-width="2"/>
+      </g>
+      <circle cx="51" cy="62" r="2.4" fill="#4a3428"/><circle cx="69" cy="62" r="2.4" fill="#4a3428"/>
+      <ellipse cx="60" cy="70.5" rx="3" ry="2.2" fill="#4a3428"/>
+      <circle cx="40" cy="71" r="3.2" fill="#ef7f72" opacity=".85"/><circle cx="80" cy="71" r="3.2" fill="#ef7f72" opacity=".85"/>
+    
+      <g stroke="#6b5040" stroke-width="2.2" stroke-linejoin="round">
+        <path d="M47 100 h26 l-3 40 h-20z" fill="#fff"/>
+        <path d="M46 116 h28 l-1 10 h-26z" fill="#b8916f"/>
+        <path d="M44 100 q16 -12 32 0z" fill="#e9827a"/>
+      </g>
+    
+      <g stroke="#6b5040" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 108 q12 14 24 12 M100 108 q-12 14 -24 12" fill="none"/>
+        <circle cx="46" cy="120" r="5" fill="#f5dca0"/><circle cx="74" cy="120" r="5" fill="#f5dca0"/>
+      </g>
+    </g><g transform="translate(51 0) scale(.9)"><path d="M10 17 C2 11 0 7 2.5 3.5 C5 0.5 9 2 10 5 C11 2 15 0.5 17.5 3.5 C20 7 18 11 10 17Z" fill="#e04a3f"/></g></svg>
